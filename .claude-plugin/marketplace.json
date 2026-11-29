@@ -1,0 +1,5 @@
+{
+  "name": "chibi-buddy",
+  "owner": { "name": "ATCB1" },
+  "plugins": [{ "name": "chibi-buddy", "source": "./" }]
+}

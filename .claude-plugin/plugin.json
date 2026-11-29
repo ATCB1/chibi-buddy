@@ -1,0 +1,6 @@
+{
+  "name": "chibi-buddy",
+  "version": "0.1.0",
+  "description": "A little chibi mascot who wanders above the prompt, wiggles while Claude thinks, cheers when a turn ends, and gets nervous as usage limits get close.",
+  "types": "./types/index.d.ts"
+}
